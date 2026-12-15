@@ -1,0 +1,5 @@
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:720px;margin:0 auto;padding:24px 20px 64px;line-height:1.75;color:#222}
+h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2em}
+.lang{margin:1em 0 2em;font-size:.9rem}hr{margin:3em 0;border:none;border-top:1px solid #ddd}
+small{color:#666}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}a{color:#8ab4ff}hr{border-top-color:#444}small{color:#aaa}}
